@@ -1,5 +1,6 @@
 import { View, StyleSheet } from "react-native";
 import { useState } from "react";
+import { LinearGradient } from "expo-linear-gradient";
 
 import { weatherData } from "@/data/weatherData";
 
@@ -24,23 +25,33 @@ export default function App() {
   };
 
   return (
-    <View style={styles.container}>
-      <HeaderCiudad city={data.city} />
+    <LinearGradient
+      testID="screen-weather"
+      colors={["#cfd9df", "#e2ebf0"]}
+      style={styles.container}
+    >
+      <View style={styles.card}>
+        <HeaderCiudad city={data.city} />
 
-      <NavegacionDias day={data.day} onPrev={prevDay} onNext={nextDay} />
+        <NavegacionDias
+          day={data.day}
+          onPrev={prevDay}
+          onNext={nextDay}
+        />
 
-      <IconoClima condition={data.condition} />
+        <IconoClima condition={data.condition} />
 
-      <MetricasSecundarias
-        humidity={data.humidity}
-        pressure={data.pressure}
-        wind={data.wind}
-      />
+        <MetricasSecundarias
+          humidity={data.humidity}
+          pressure={data.pressure}
+          wind={data.wind}
+        />
 
-      <TemperaturaPrincipal temp={data.temp} />
+        <TemperaturaPrincipal temp={data.temp} />
 
-      <TemperaturasMinMax min={data.min} max={data.max} />
-    </View>
+        <TemperaturasMinMax min={data.min} max={data.max} />
+      </View>
+    </LinearGradient>
   );
 }
 
@@ -48,6 +59,19 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     justifyContent: "center",
+  },
+
+  card: {
+    backgroundColor: "white",
+    marginHorizontal: 20,
+    borderRadius: 20,
+    padding: 25,
     alignItems: "center",
+
+    shadowColor: "#000",
+    shadowOpacity: 0.2,
+    shadowRadius: 10,
+
+    elevation: 6,
   },
 });

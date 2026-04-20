@@ -8,9 +8,9 @@ export default function TemperaturasMinMax({
   max: number;
 }) {
   return (
-    <View testID="min-max-temp" style={styles.container}>
-      <Text>{min}°</Text>
-      <Text>{max}°</Text>
+    <View style={styles.container}>
+      <Text testID="temp-min">{min}°</Text>
+      <Text testID="temp-max">{max}°</Text>
     </View>
   );
 }

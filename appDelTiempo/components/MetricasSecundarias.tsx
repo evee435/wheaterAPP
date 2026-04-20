@@ -9,24 +9,22 @@ export default function MetricasSecundarias({
   pressure: number;
   wind: number;
 }) {
-  return (
-    <View testID="weather-metrics" style={styles.container}>
-      
-      <View style={styles.metric}>
-        <Text style={styles.icon}>💧</Text>
-        <Text>{humidity}%</Text>
+ return (
+    <View style={styles.container}>
+      <View testID="metric-item" style={styles.metric}>
+        <Text testID="metric-icon">💧</Text>
+        <Text testID="metric-value">{humidity}%</Text>
       </View>
 
-      <View style={styles.metric}>
-        <Text style={styles.icon}>🌡️</Text>
-        <Text>{pressure} hPa</Text>
+      <View testID="metric-item" style={styles.metric}>
+        <Text testID="metric-icon">🌡️</Text>
+        <Text testID="metric-value">{pressure} hPa</Text>
       </View>
 
-      <View style={styles.metric}>
-        <Text style={styles.icon}>🌬️</Text>
-        <Text>{wind} m/s</Text>
+      <View testID="metric-item" style={styles.metric}>
+        <Text testID="metric-icon">🌬️</Text>
+        <Text testID="metric-value">{wind} m/s</Text>
       </View>
-
     </View>
   );
 }
@@ -34,12 +32,13 @@ export default function MetricasSecundarias({
 const styles = StyleSheet.create({
   container: {
     alignItems: "center",
-    gap: 10,
+    marginTop: 10,
+    gap: 8,
   },
   metric: {
     flexDirection: "row",
     alignItems: "center",
-    gap: 5,
+    gap: 8,
   },
   icon: {
     fontSize: 16,

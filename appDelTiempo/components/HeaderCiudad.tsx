@@ -2,7 +2,7 @@ import { Text, StyleSheet } from "react-native";
 
 export default function HeaderCiudad({ city }: { city: string }) {
   return (
-    <Text testID="city-name" style={styles.text}>
+    <Text testID="header-city" style={styles.text}>
       {city}
     </Text>
   );
@@ -10,9 +10,10 @@ export default function HeaderCiudad({ city }: { city: string }) {
 
 const styles = StyleSheet.create({
   text: {
-    fontSize: 28,
-    fontWeight: "bold",
-    textAlign: "center",
-    marginTop: 20,
+    fontSize: 30,
+  fontWeight: "800",
+  letterSpacing: 2,
+  textAlign: "center",
+  marginTop: 10,
   },
 });

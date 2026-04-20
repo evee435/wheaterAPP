@@ -6,8 +6,12 @@ export default function IconoClima({ condition }: { condition: string }) {
   if (condition === "rain") icon = "🌧️";
   if (condition === "cloudy") icon = "☁️";
 
-  return (
-    <View testID="weather-icon" style={styles.container}>
+ return (
+    <View
+      testID={`icon-weather-${condition}`}
+      accessibilityRole="image"
+      style={styles.container}
+    >
       <Text style={styles.icon}>{icon}</Text>
     </View>
   );
@@ -19,6 +23,6 @@ const styles = StyleSheet.create({
     marginVertical: 20,
   },
   icon: {
-    fontSize: 80,
+    fontSize: 90,
   },
 });

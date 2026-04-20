@@ -1,7 +1,7 @@
 export const weatherData = [
   {
     day: "4/21",
-    city: "TOKYO",
+    city: "PLAYA DEL CARMEN",
     temp: 26,
     min: 21,
     max: 28,
@@ -12,7 +12,7 @@ export const weatherData = [
   },
   {
     day: "4/22",
-    city: "TOKYO",
+    city: "PLAYA DEL CARMEN",
     temp: 21,
     min: 16,
     max: 25,
@@ -23,7 +23,7 @@ export const weatherData = [
   },
   {
     day: "4/23",
-    city: "TOKYO",
+    city: "PLAYA DEL CARMEN",
     temp: 16,
     min: 13,
     max: 21,

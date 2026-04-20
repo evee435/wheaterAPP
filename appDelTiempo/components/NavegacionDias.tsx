@@ -11,13 +11,13 @@ export default function NavegacionDias({
 }) {
   return (
     <View testID="day-navigation" style={styles.container}>
-      <Pressable onPress={onPrev}>
+      <Pressable testID="button-prev-day" onPress={onPrev}>
         <Text>{"<"}</Text>
       </Pressable>
 
       <Text testID="selected-day">{day}</Text>
 
-      <Pressable onPress={onNext}>
+      <Pressable testID="button-next-day" onPress={onNext}>
         <Text>{">"}</Text>
       </Pressable>
     </View>
@@ -28,8 +28,8 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: "row",
     justifyContent: "space-between",
-    width: 120,
+    width: 140,
     alignSelf: "center",
-    marginVertical: 10,
+    marginVertical: 15,
   },
 });
